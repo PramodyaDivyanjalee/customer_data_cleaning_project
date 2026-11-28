@@ -1,0 +1,85 @@
+customer_id,full_name,email,signup_date,country,spend,segment,is_active
+CUST-00001104,Omar Weber,omar.weber@corp.example,2023-11-19,Germany,268.81,Mid-Market,True
+CUST-00001104,Omar Weber,omar.weber@corp.example,2023-11-19,Germany,268.81,Mid-Market,True
+CUST-00001157,Ravi Nguyen,ravi.nguyen@corp.example,2023-03-23,Brazil,100.44,Enterprise,True
+CUST-00001157,Ravi Nguyen,ravi.nguyen@corp.example,2023-03-23,Brazil,100.44,Enterprise,True
+CUST-00001215,Marcus Costa,marcus.costa@example.com,2025-05-16,United Kingdom,540.0,Enterprise,True
+CUST-00001215,Marcus Costa,marcus.costa@example.com,2025-05-16,United Kingdom,540.0,Enterprise,True
+CUST-00001273,Grace Ferrari,grace.ferrari@mail.test,2025-04-19,United States,238.7,Small Business,False
+CUST-00001273,Grace Ferrari,grace.ferrari@mail.test,2025-04-19,United States,238.7,Small Business,False
+CUST-00001298,Jonas Patel,jonas.patel@example.com,2024-06-05,United States,77.01,Enterprise,False
+CUST-00001298,Jonas Patel,jonas.patel@example.com,2024-06-05,United States,77.01,Enterprise,False
+CUST-00001302,Sofia Haddad,,2024-05-24,Brazil,96.28,Small Business,True
+CUST-00001302,Sofia Haddad,,2024-05-24,Brazil,96.28,Small Business,True
+CUST-00001397,Ravi Costa,ravi.costa@corp.example,2024-07-14,Brazil,442.66,Consumer,False
+CUST-00001397,Ravi Costa,ravi.costa@corp.example,2024-07-14,Brazil,442.66,Consumer,False
+CUST-00001423,Mikael Brennan,,2024-11-19,Brazil,145.69,Small Business,True
+CUST-00001423,Mikael Brennan,,2024-11-19,Brazil,145.69,Small Business,True
+CUST-00001471,Priya Lindqvist,priya.lindqvist@mail.test,2023-12-29,France,16393.0,Small Business,False
+CUST-00001471,Priya Lindqvist,priya.lindqvist@mail.test,2023-12-29,France,16393.0,Small Business,False
+CUST-00001476,Tomás Okafor,toms.okafor@example.com,2023-07-11,Brazil,393.42,Mid-Market,False
+CUST-00001476,Tomás Okafor,toms.okafor@example.com,2023-07-11,Brazil,393.42,Mid-Market,False
+CUST-00001588,Ana Nguyen,ana.nguyen@example.com,2025-06-08,United States,318.18,Enterprise,False
+CUST-00001588,Ana Nguyen,ana.nguyen@example.com,2025-06-08,United States,318.18,Enterprise,False
+CUST-00001793,Priya Okafor,priya.okafor@corp.example,2024-02-08,France,284.0,Consumer,True
+CUST-00001793,Priya Okafor,priya.okafor@corp.example,2024-02-08,France,284.0,Consumer,True
+CUST-1024,Grace Ferrari,grace.ferrari@example.com,2023-04-26,Brazil,115.96,Mid-Market,True
+CUST-1024,Grace Ferrari,grace.ferrari@example.com,2023-04-26,Brazil,115.96,Mid-Market,True
+CUST-1035,Aisha Brennan,aisha.brennan@corp.example,2024-02-07,United States,236.0,Small Business,False
+CUST-1035,Aisha Brennan,aisha.brennan@corp.example,2024-02-07,United States,236.0,Small Business,False
+CUST-1037,Mikael Odwyer,mikael.odwyer@corp.example,2023-04-18,Brazil,189.88,Mid-Market,False
+CUST-1037,Mikael Odwyer,mikael.odwyer@corp.example,2023-04-18,Brazil,189.88,Mid-Market,False
+CUST-1039,Omar Costa,omar.costa@mail.test,2024-06-03,France,76.77,Enterprise,False
+CUST-1039,Omar Costa,omar.costa@mail.test,2024-06-03,France,76.77,Enterprise,False
+CUST-1040,Mikael Brennan,mikael.brennan@mail.test,2024-09-28,France,2787.22,Mid-Market,False
+CUST-1040,Mikael Brennan,mikael.brennan@mail.test,2024-09-28,France,2787.22,Mid-Market,False
+CUST-1045,Yuki Nakamura,yuki.nakamura@corp.example,2025-04-28,Germany,596.05,Small Business,False
+CUST-1045,Yuki Nakamura,yuki.nakamura@corp.example,2025-04-28,Germany,596.05,Small Business,False
+CUST-1063,Priya Odwyer,priya.odwyer@corp.example,2025-04-28,Brazil,137.74,Mid-Market,True
+CUST-1063,Priya Odwyer,priya.odwyer@corp.example,2025-04-28,Brazil,137.74,Mid-Market,True
+CUST-1111,Priya Weber,priya.weber@example.com,2024-07-07,United States,364.88,Enterprise,True
+CUST-1111,Priya Weber,priya.weber@example.com,2024-07-07,United States,364.88,Enterprise,True
+CUST-1112,Ravi Weber,ravi.weber@mail.test,2024-09-01,United Kingdom,,Mid-Market,True
+CUST-1112,Ravi Weber,ravi.weber@mail.test,2024-09-01,United Kingdom,,Mid-Market,True
+CUST-1161,Aisha Kowalski,,2023-05-16,United States,,Consumer,True
+CUST-1161,Aisha Kowalski,,2023-05-16,United States,,Consumer,True
+CUST-1269,Yuki Haddad,yuki.haddad@example.com,2023-06-21,United Kingdom,171623.0,Mid-Market,True
+CUST-1269,Yuki Haddad,yuki.haddad@example.com,2023-06-21,United Kingdom,171623.0,Mid-Market,True
+CUST-1287,Ana Brennan,ana.brennan@example.com,2024-11-27,United Kingdom,245.82,Small Business,True
+CUST-1287,Ana Brennan,ana.brennan@example.com,2024-11-27,United Kingdom,245.82,Small Business,True
+CUST-1313,Chen Haddad,chen.haddad@corp.example,,United States,56.72,Small Business,False
+CUST-1313,Chen Haddad,chen.haddad@corp.example,,United States,56.72,Small Business,False
+CUST-1324,Mikael Patel,mikael.patel@example.com,2023-06-21,Brazil,445.0,Consumer,True
+CUST-1324,Mikael Patel,mikael.patel@example.com,2023-06-21,Brazil,445.0,Consumer,True
+CUST-1391,Noor Okafor,noor.okafor@example.com,2024-07-13,United Kingdom,48.17,Enterprise,False
+CUST-1391,Noor Okafor,noor.okafor@example.com,2024-07-13,United Kingdom,48.17,Enterprise,False
+CUST-1413,Ana Okafor,ana.okafor@mail.test,2024-11-24,United States,147.59,Small Business,True
+CUST-1413,Ana Okafor,ana.okafor@mail.test,2024-11-24,United States,147.59,Small Business,True
+CUST-1443,Ravi Nguyen,ravi.nguyen@mail.test,2024-06-16,United Kingdom,,Enterprise,False
+CUST-1443,Ravi Nguyen,ravi.nguyen@mail.test,2024-06-16,United Kingdom,,Enterprise,False
+CUST-1491,Grace Nakamura,grace.nakamura@mail.test,2023-02-08,United Kingdom,23990.0,Mid-Market,True
+CUST-1491,Grace Nakamura,grace.nakamura@mail.test,2023-02-08,United Kingdom,23990.0,Mid-Market,True
+CUST-1518,Marcus Okafor,marcus.okafor@corp.example,2023-03-13,Brazil,130.82,Consumer,False
+CUST-1518,Marcus Okafor,marcus.okafor@corp.example,2023-03-13,Brazil,130.82,Consumer,False
+CUST-1519,Ravi Nakamura,ravi.nakamura@corp.example,2024-09-27,Germany,49.63,Small Business,True
+CUST-1519,Ravi Nakamura,ravi.nakamura@corp.example,2024-09-27,Germany,49.63,Small Business,True
+CUST-1584,Noor Kowalski,noor.kowalski@corp.example,2023-01-07,Germany,357.33,Enterprise,True
+CUST-1584,Noor Kowalski,noor.kowalski@corp.example,2023-01-07,Germany,357.33,Enterprise,True
+CUST-1615,Aisha Ferrari,aisha.ferrari@example.com,2024-12-11,France,77.0,Enterprise,True
+CUST-1615,Aisha Ferrari,aisha.ferrari@example.com,2024-12-11,France,77.0,Enterprise,True
+CUST-1639,Priya Nakamura,,2025-05-26,France,175.53,Enterprise,True
+CUST-1639,Priya Nakamura,,2025-05-26,France,175.53,Enterprise,True
+CUST-1685,Ravi Costa,ravi.costa@corp.example,2024-02-09,France,286.67,Mid-Market,False
+CUST-1685,Ravi Costa,ravi.costa@corp.example,2024-02-09,France,286.67,Mid-Market,False
+CUST-1694,Marcus Ferrari,marcus.ferrari@mail.test,2025-06-14,France,22557.0,Small Business,True
+CUST-1694,Marcus Ferrari,marcus.ferrari@mail.test,2025-06-14,France,22557.0,Small Business,True
+CUST-1710,Ana Okafor,ana.okafor@corp.example,2024-04-02,United States,,Mid-Market,True
+CUST-1710,Ana Okafor,ana.okafor@corp.example,2024-04-02,United States,,Mid-Market,True
+CUST-1715,Omar Kowalski,omar.kowalski@corp.example,2023-01-29,Germany,4199.0,Enterprise,True
+CUST-1715,Omar Kowalski,omar.kowalski@corp.example,2023-01-29,Germany,4199.0,Enterprise,True
+CUST-1721,Mikael Okafor,mikael.okafor@mail.test,2023-11-30,United States,137.67,Small Business,False
+CUST-1721,Mikael Okafor,mikael.okafor@mail.test,2023-11-30,United States,137.67,Small Business,False
+CUST-1770,Mikael Nguyen,mikael.nguyen@example.com,2024-10-24,Germany,150.53,Enterprise,False
+CUST-1770,Mikael Nguyen,mikael.nguyen@example.com,2024-10-24,Germany,150.53,Enterprise,False
+CUST-1912,Ana Nakamura,ana.nakamura@mail.test,2023-09-27,United Kingdom,258.31,Small Business,False
+CUST-1912,Ana Nakamura,ana.nakamura@mail.test,2023-09-27,United Kingdom,258.31,Small Business,False

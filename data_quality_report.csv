@@ -1,0 +1,9 @@
+Column,Original Missing Values,Final Missing Values,Final Data Type
+customer_id,0,0,string
+full_name,0,0,string
+email,31,94,string
+signup_date,31,54,datetime64[ns]
+country,0,0,object
+spend,38,62,Float64
+segment,0,0,object
+is_active,0,0,boolean
